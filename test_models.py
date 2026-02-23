@@ -1,0 +1,1 @@
+from backend.gemini_client import client
